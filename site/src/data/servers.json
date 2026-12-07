@@ -464,7 +464,7 @@
     "stars": 3,
     "last_commit": "2026-12-04T15:50:09Z",
     "gh_forks": 1,
-    "gh_open_issues": 8,
+    "gh_open_issues": 9,
     "gh_license": "MIT",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -998,8 +998,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 543,
-    "last_commit": "2026-12-06T10:58:06Z",
+    "stars": 544,
+    "last_commit": "2026-12-07T16:01:26Z",
     "gh_forks": 75,
     "gh_open_issues": 14,
     "gh_license": "Apache-2.0",
@@ -1645,7 +1645,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 20,
-    "last_commit": "2026-12-05T11:50:20Z",
+    "last_commit": "2026-12-07T15:04:37Z",
     "gh_forks": 3,
     "gh_open_issues": 5,
     "gh_license": "MIT",
@@ -1806,7 +1806,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 18,
-    "last_commit": "2026-12-07T00:54:03Z",
+    "last_commit": "2026-12-07T17:27:45Z",
     "gh_forks": 0,
     "gh_open_issues": 0,
     "gh_license": "MIT",
@@ -2359,10 +2359,10 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 250,
-    "last_commit": "2026-12-07T01:52:33Z",
+    "stars": 251,
+    "last_commit": "2026-12-07T15:01:54Z",
     "gh_forks": 47,
-    "gh_open_issues": 64,
+    "gh_open_issues": 63,
     "gh_license": "Apache-2.0",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -2864,34 +2864,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 7,
-    "last_commit": "2026-12-01T18:24:26Z",
-    "gh_forks": 0,
-    "gh_open_issues": 8,
-    "gh_license": "BSD-3-Clause",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "ai-agents",
-      "aks",
-      "aws",
-      "azure",
-      "cross-platform",
-      "eks",
-      "evals",
-      "gcp",
-      "gke",
-      "governance",
-      "guardrails",
-      "kubernetes",
-      "mcp",
-      "mcp-server",
-      "monitoring",
-      "multi-zone",
-      "oauth",
-      "observability",
-      "sso",
-      "terraform"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "blockrunai/blockrun-mcp",
@@ -2931,20 +2905,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 393,
-    "last_commit": "2026-12-06T22:08:28Z",
-    "gh_forks": 42,
-    "gh_open_issues": 0,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "ai",
-      "claude-code",
-      "llm",
-      "mcp",
-      "mcp-server",
-      "x402"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "bridgenode-ai/bridgenode-mcp",
@@ -2984,34 +2946,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 1,
-    "last_commit": "2026-11-22T19:12:46Z",
-    "gh_forks": 0,
-    "gh_open_issues": 17,
-    "gh_license": "MIT-0",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "agentic-commerce",
-      "ai-agents",
-      "autonomous-agents",
-      "gasless",
-      "gpt-oss",
-      "http-402",
-      "inference",
-      "llm",
-      "mcp",
-      "micropayments",
-      "minimax",
-      "moonshot",
-      "no-api-key",
-      "openai-compatible",
-      "pay-per-request",
-      "solana",
-      "stablecoin",
-      "usdc",
-      "vision",
-      "x402"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "camerxnduff/x402-router-mcp",
@@ -3052,24 +2988,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 0,
-    "last_commit": "2026-11-30T07:48:53Z",
-    "gh_forks": 0,
-    "gh_open_issues": 1,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "agent-payments",
-      "ai-agents",
-      "base",
-      "discovery",
-      "mcp",
-      "mcp-server",
-      "router",
-      "solana",
-      "usdc",
-      "x402",
-      "x402-protocol"
-    ]
+    "last_commit": ""
   },
   {
     "name": "cgrtml/reasongate",
@@ -3109,23 +3028,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 17,
-    "last_commit": "2026-12-03T03:00:15Z",
-    "gh_forks": 0,
-    "gh_open_issues": 2,
-    "gh_license": "Apache-2.0",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "ai-safety",
-      "explainable-ai",
-      "guardrails",
-      "jailbreak-detection",
-      "llm-guardrails",
-      "llm-security",
-      "owasp-llm",
-      "prompt-injection",
-      "python"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "charleswei118/web2mcp",
@@ -3165,24 +3069,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 5,
-    "last_commit": "2026-11-25T22:31:09Z",
-    "gh_forks": 4,
-    "gh_open_issues": 6,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "ai-agents",
-      "ai-tools",
-      "api-gateway",
-      "cloudflare-workers",
-      "llm",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "openapi",
-      "serverless"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "cinderwright-ai/cinderwright-api",
@@ -3222,26 +3110,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 4,
-    "last_commit": "2026-08-30T13:00:19Z",
-    "gh_forks": 1,
-    "gh_open_issues": 6,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "agent",
-      "ai-agent",
-      "api",
-      "autonomous-agent",
-      "base",
-      "discovery",
-      "mcp",
-      "mcp-server",
-      "micropayments",
-      "openclaw",
-      "usdc",
-      "x402"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "Continuum-AI-Corp/orcarouter-mcp-server",
@@ -3281,29 +3151,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 14,
-    "last_commit": "2026-10-22T07:05:30Z",
-    "gh_forks": 5,
-    "gh_open_issues": 8,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "ai-gateway",
-      "anthropic",
-      "claude-code",
-      "claude-desktop",
-      "cursor",
-      "deepseek",
-      "gemini",
-      "grok",
-      "llm",
-      "mcp",
-      "minimax",
-      "model-context-protocol",
-      "openai",
-      "orcarouter",
-      "windsur"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "Data-Everything/mcp-server-templates",
@@ -3343,24 +3192,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 22,
-    "last_commit": "2025-08-29T06:28:47Z",
-    "gh_forks": 5,
-    "gh_open_issues": 4,
-    "gh_license": "NOASSERTION",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "ai",
-      "claude",
-      "crew-ai",
-      "cursor",
-      "langchain",
-      "llm",
-      "mcp",
-      "mcp-server",
-      "openai",
-      "vscode"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "depwire/depwire",
@@ -16874,6 +16707,47 @@
       "embedded": false,
       "macos": true,
       "windows": false,
+      "linux": true,
+      "remote": false,
+      "plugin": false,
+      "tool": false,
+      "package": false
+    },
+    "compatible_clients": [
+      "claude_code",
+      "cursor",
+      "codex",
+      "windsurf",
+      "continue",
+      "cline"
+    ],
+    "source": "punkpeye/awesome-mcp-servers",
+    "stars": 0,
+    "last_commit": ""
+  },
+  {
+    "name": "RohanRajesh55/MediSense-AI",
+    "url": "https://github.com/RohanRajesh55/MediSense-AI",
+    "github_url": "https://github.com/RohanRajesh55/MediSense-AI",
+    "description": "Clinical medication safety, OpenFDA drug labels & FAERS reaction signals, ClinicalTrials.gov v2 studies, PubMed citations, deterministic negation-aware red-flag screening, and citation verification (zero-LLM, MIT).",
+    "category": "Biology, Medicine and Bioinformatics",
+    "subcategory": "",
+    "language": "",
+    "badges": {
+      "official": false,
+      "fast": false,
+      "cloud": true,
+      "local_install": true,
+      "python": true,
+      "nodejs": false,
+      "rust": false,
+      "go": false,
+      "java": false,
+      "ai_native": false,
+      "cli": false,
+      "embedded": false,
+      "macos": true,
+      "windows": true,
       "linux": true,
       "remote": false,
       "plugin": false,
