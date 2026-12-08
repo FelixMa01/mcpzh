@@ -999,9 +999,9 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 544,
-    "last_commit": "2026-12-07T16:01:26Z",
+    "last_commit": "2026-12-07T20:53:56Z",
     "gh_forks": 75,
-    "gh_open_issues": 14,
+    "gh_open_issues": 19,
     "gh_license": "Apache-2.0",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -1806,7 +1806,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 18,
-    "last_commit": "2026-12-07T17:27:45Z",
+    "last_commit": "2026-12-08T02:30:49Z",
     "gh_forks": 0,
     "gh_open_issues": 0,
     "gh_license": "MIT",
@@ -2652,9 +2652,9 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 1,
-    "last_commit": "2026-12-03T15:39:51Z",
+    "last_commit": "2026-12-08T04:55:09Z",
     "gh_forks": 3,
-    "gh_open_issues": 13,
+    "gh_open_issues": 14,
     "gh_license": "",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -2864,8 +2864,34 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 7,
+    "last_commit": "2026-12-01T18:24:26Z",
+    "gh_forks": 0,
+    "gh_open_issues": 8,
+    "gh_license": "BSD-3-Clause",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "ai-agents",
+      "aks",
+      "aws",
+      "azure",
+      "cross-platform",
+      "eks",
+      "evals",
+      "gcp",
+      "gke",
+      "governance",
+      "guardrails",
+      "kubernetes",
+      "mcp",
+      "mcp-server",
+      "monitoring",
+      "multi-zone",
+      "oauth",
+      "observability",
+      "sso",
+      "terraform"
+    ]
   },
   {
     "name": "blockrunai/blockrun-mcp",
@@ -2905,8 +2931,20 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 393,
+    "last_commit": "2026-12-08T02:06:17Z",
+    "gh_forks": 41,
+    "gh_open_issues": 0,
+    "gh_license": "MIT",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "ai",
+      "claude-code",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "x402"
+    ]
   },
   {
     "name": "bridgenode-ai/bridgenode-mcp",
@@ -2946,8 +2984,34 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 1,
+    "last_commit": "2026-11-22T19:12:46Z",
+    "gh_forks": 0,
+    "gh_open_issues": 17,
+    "gh_license": "MIT-0",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "agentic-commerce",
+      "ai-agents",
+      "autonomous-agents",
+      "gasless",
+      "gpt-oss",
+      "http-402",
+      "inference",
+      "llm",
+      "mcp",
+      "micropayments",
+      "minimax",
+      "moonshot",
+      "no-api-key",
+      "openai-compatible",
+      "pay-per-request",
+      "solana",
+      "stablecoin",
+      "usdc",
+      "vision",
+      "x402"
+    ]
   },
   {
     "name": "camerxnduff/x402-router-mcp",
@@ -2988,7 +3052,24 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 0,
-    "last_commit": ""
+    "last_commit": "2026-11-30T07:48:53Z",
+    "gh_forks": 0,
+    "gh_open_issues": 1,
+    "gh_license": "MIT",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "agent-payments",
+      "ai-agents",
+      "base",
+      "discovery",
+      "mcp",
+      "mcp-server",
+      "router",
+      "solana",
+      "usdc",
+      "x402",
+      "x402-protocol"
+    ]
   },
   {
     "name": "cgrtml/reasongate",
@@ -3028,8 +3109,23 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 18,
+    "last_commit": "2026-12-03T03:00:15Z",
+    "gh_forks": 0,
+    "gh_open_issues": 2,
+    "gh_license": "Apache-2.0",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "ai-safety",
+      "explainable-ai",
+      "guardrails",
+      "jailbreak-detection",
+      "llm-guardrails",
+      "llm-security",
+      "owasp-llm",
+      "prompt-injection",
+      "python"
+    ]
   },
   {
     "name": "charleswei118/web2mcp",
@@ -3069,8 +3165,24 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 5,
+    "last_commit": "2026-11-25T22:31:09Z",
+    "gh_forks": 4,
+    "gh_open_issues": 6,
+    "gh_license": "MIT",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "ai-agents",
+      "ai-tools",
+      "api-gateway",
+      "cloudflare-workers",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openapi",
+      "serverless"
+    ]
   },
   {
     "name": "cinderwright-ai/cinderwright-api",
@@ -3110,8 +3222,26 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 4,
+    "last_commit": "2026-08-30T13:00:19Z",
+    "gh_forks": 1,
+    "gh_open_issues": 6,
+    "gh_license": "MIT",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "agent",
+      "ai-agent",
+      "api",
+      "autonomous-agent",
+      "base",
+      "discovery",
+      "mcp",
+      "mcp-server",
+      "micropayments",
+      "openclaw",
+      "usdc",
+      "x402"
+    ]
   },
   {
     "name": "Continuum-AI-Corp/orcarouter-mcp-server",
@@ -3151,8 +3281,29 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 14,
+    "last_commit": "2026-10-22T07:05:30Z",
+    "gh_forks": 5,
+    "gh_open_issues": 8,
+    "gh_license": "MIT",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "ai-gateway",
+      "anthropic",
+      "claude-code",
+      "claude-desktop",
+      "cursor",
+      "deepseek",
+      "gemini",
+      "grok",
+      "llm",
+      "mcp",
+      "minimax",
+      "model-context-protocol",
+      "openai",
+      "orcarouter",
+      "windsur"
+    ]
   },
   {
     "name": "Data-Everything/mcp-server-templates",
@@ -10681,6 +10832,47 @@
       "macos": true,
       "windows": true,
       "linux": true,
+      "remote": false,
+      "plugin": false,
+      "tool": false,
+      "package": false
+    },
+    "compatible_clients": [
+      "claude_code",
+      "cursor",
+      "codex",
+      "windsurf",
+      "continue",
+      "cline"
+    ],
+    "source": "punkpeye/awesome-mcp-servers",
+    "stars": 0,
+    "last_commit": ""
+  },
+  {
+    "name": "HIIIOCG/Yugodo-Live",
+    "url": "https://github.com/HIIIOCG/Yugodo-Live",
+    "github_url": "https://github.com/HIIIOCG/Yugodo-Live",
+    "description": "Drive a real-time 3D VRM avatar window for VTuber streaming: switch characters, move the camera and key light, take a screenshot to check the result, and undo any change. Spout output for OBS.",
+    "category": "Art & Culture",
+    "subcategory": "",
+    "language": "",
+    "badges": {
+      "official": true,
+      "fast": false,
+      "cloud": false,
+      "local_install": true,
+      "python": false,
+      "nodejs": false,
+      "rust": true,
+      "go": false,
+      "java": false,
+      "ai_native": false,
+      "cli": false,
+      "embedded": false,
+      "macos": true,
+      "windows": true,
+      "linux": false,
       "remote": false,
       "plugin": false,
       "tool": false,
