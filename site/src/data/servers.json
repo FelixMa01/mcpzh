@@ -406,22 +406,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 1,
-    "last_commit": "2026-11-21T03:59:15Z",
-    "gh_forks": 1,
-    "gh_open_issues": 0,
-    "gh_license": "Apache-2.0",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "a2a",
-      "agent-protocol",
-      "agent-registry",
-      "agentic-commerce-protocol",
-      "ai-agents",
-      "marketplace",
-      "mcp",
-      "negotiation"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "inth3shadows/terse",
@@ -461,29 +447,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 3,
-    "last_commit": "2026-12-08T15:31:01Z",
-    "gh_forks": 1,
-    "gh_open_issues": 9,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "agent",
-      "ai-agents",
-      "claude-code",
-      "compression",
-      "context-engineering",
-      "json",
-      "llm",
-      "lossless",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "proxy",
-      "python",
-      "token-optimization",
-      "tokens"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "402signalhq/402signal",
@@ -565,12 +530,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 0,
-    "last_commit": "2026-09-28T09:34:50Z",
-    "gh_forks": 0,
-    "gh_open_issues": 0,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": []
+    "last_commit": ""
   },
   {
     "name": "GarphenGate/moltline-mcp",
@@ -611,19 +571,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 0,
-    "last_commit": "2026-11-29T13:59:33Z",
-    "gh_forks": 0,
-    "gh_open_issues": 0,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "agent-skills",
-      "ai-agents",
-      "claude",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol"
-    ]
+    "last_commit": ""
   },
   {
     "name": "team886/findagent-mcp",
@@ -664,19 +612,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 0,
-    "last_commit": "2026-11-25T12:18:53Z",
-    "gh_forks": 0,
-    "gh_open_issues": 0,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "agent-marketplace",
-      "ai-agents",
-      "cross-llm",
-      "findagent",
-      "mcp",
-      "mcp-server"
-    ]
+    "last_commit": ""
   },
   {
     "name": "BotHireAgent/BotHireMCPServer",
@@ -716,30 +652,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 1,
-    "last_commit": "2026-12-06T08:01:58Z",
-    "gh_forks": 0,
-    "gh_open_issues": 0,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "agent-marketplace",
-      "agent-payments",
-      "ai-agents",
-      "arbitrum",
-      "base",
-      "bnb-chain",
-      "bothire",
-      "escrow",
-      "gasless",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "solana",
-      "usdc",
-      "usdt",
-      "x402"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "@neoninnovationlab/neon-mcp-gateway",
@@ -780,18 +694,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 0,
-    "last_commit": "2026-09-15T23:07:47Z",
-    "gh_forks": 0,
-    "gh_open_issues": 0,
-    "gh_license": "",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "ai-agents",
-      "gateway",
-      "mcp",
-      "model-context-protocol",
-      "zero-trust"
-    ]
+    "last_commit": ""
   },
   {
     "name": "daedalusdevelopmentgroup/ddg-agent-payable-services",
@@ -832,28 +735,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 0,
-    "last_commit": "2026-10-13T16:14:16Z",
-    "gh_forks": 0,
-    "gh_open_issues": 6,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "agent-commerce",
-      "agent-payments",
-      "ai-agents",
-      "base",
-      "llm-gateway",
-      "machine-payments",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "openai-compatible",
-      "openapi",
-      "python",
-      "security",
-      "usdc",
-      "x402"
-    ]
+    "last_commit": ""
   },
   {
     "name": "forgemeshlabs/coinopai-mcp",
@@ -893,26 +775,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 1,
-    "last_commit": "2026-11-17T17:42:35Z",
-    "gh_forks": 2,
-    "gh_open_issues": 2,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "agent-commerce",
-      "ai-agents",
-      "base",
-      "crypto",
-      "forgemesh",
-      "mcp",
-      "micropayments",
-      "model-context-protocol",
-      "monetization",
-      "signals",
-      "usdc",
-      "x402"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "forgemeshlabs/anomaly-mcp",
@@ -953,12 +817,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 0,
-    "last_commit": "2026-11-14T08:27:28Z",
-    "gh_forks": 0,
-    "gh_open_issues": 0,
-    "gh_license": "MIT",
-    "gh_default_branch": "master",
-    "gh_topics": []
+    "last_commit": ""
   },
   {
     "name": "1mcp/agent",
@@ -998,20 +857,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 542,
-    "last_commit": "2026-12-08T16:14:16Z",
-    "gh_forks": 76,
-    "gh_open_issues": 19,
-    "gh_license": "Apache-2.0",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "mcp",
-      "mcp-client",
-      "mcp-gateway",
-      "mcp-proxy",
-      "mcp-server",
-      "unified-mcp-server"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "2s-io/sdk",
@@ -1051,13 +898,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 9,
-    "last_commit": "2026-12-01T02:32:29Z",
-    "gh_forks": 0,
-    "gh_open_issues": 3,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": []
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "8randonpickart5/alderpost-mcp",
@@ -1097,13 +939,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 2,
-    "last_commit": "2026-04-21T20:23:36Z",
-    "gh_forks": 0,
-    "gh_open_issues": 1,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": []
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "forgemeshlabs/utility-grid-mcp",
@@ -1144,12 +981,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 0,
-    "last_commit": "2026-11-14T08:28:00Z",
-    "gh_forks": 0,
-    "gh_open_issues": 2,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": []
+    "last_commit": ""
   },
   {
     "name": "giorgio44/gateonai-mcp-server",
@@ -1189,13 +1021,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 1,
-    "last_commit": "2026-12-03T13:12:27Z",
-    "gh_forks": 0,
-    "gh_open_issues": 0,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": []
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "GTCC777/pulsenetwork-mcp",
@@ -1235,13 +1062,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 3,
-    "last_commit": "2026-10-20T17:46:05Z",
-    "gh_forks": 0,
-    "gh_open_issues": 2,
-    "gh_license": "Apache-2.0",
-    "gh_default_branch": "main",
-    "gh_topics": []
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "mcpqueen/mcpqueen",
@@ -1281,24 +1103,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 1,
-    "last_commit": "2026-12-11T02:54:53Z",
-    "gh_forks": 0,
-    "gh_open_issues": 1,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "agent-tools",
-      "ai-agents",
-      "mcp",
-      "mcp-directory",
-      "mcp-registry",
-      "mcp-security",
-      "mcp-server",
-      "mcp-servers",
-      "mcp-tools",
-      "model-context-protocol"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "minia2auk/minia2a-mcp",
@@ -1338,20 +1144,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 1,
-    "last_commit": "2026-12-06T07:45:58Z",
-    "gh_forks": 0,
-    "gh_open_issues": 4,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "ai-agents",
-      "base",
-      "mcp",
-      "model-context-protocol",
-      "usdc",
-      "x402"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "Nutshell2000/agent-data-tools",
@@ -1392,31 +1186,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 0,
-    "last_commit": "2026-12-11T05:23:14Z",
-    "gh_forks": 0,
-    "gh_open_issues": 22,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "agent-skills",
-      "ai-agents",
-      "api",
-      "base",
-      "bitcoin-fees",
-      "company-data",
-      "gemini-cli-extension",
-      "markdown",
-      "mcp",
-      "mcp-server",
-      "mpp",
-      "openai-compatible",
-      "pdf-to-text",
-      "sec-edgar",
-      "usdc",
-      "vat-validation",
-      "web-extraction",
-      "x402"
-    ]
+    "last_commit": ""
   },
   {
     "name": "szp2005/llm-prices-cn",
@@ -1457,21 +1227,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 0,
-    "last_commit": "2026-12-10T16:34:45Z",
-    "gh_forks": 0,
-    "gh_open_issues": 0,
-    "gh_license": "CC-BY-4.0",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "api-costs",
-      "claude",
-      "deepseek",
-      "llm",
-      "llmabacus",
-      "openai",
-      "pricing",
-      "token-calculator"
-    ]
+    "last_commit": ""
   },
   {
     "name": "tadas-github/a2asearch-mcp",
@@ -1511,21 +1267,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 21,
-    "last_commit": "2026-12-01T01:38:43Z",
-    "gh_forks": 0,
-    "gh_open_issues": 2,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "a2asearch",
-      "ai-agents",
-      "claude",
-      "cursor",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "Aganium/agenium",
@@ -1565,24 +1308,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 5,
-    "last_commit": "2026-10-10T07:45:16Z",
-    "gh_forks": 2,
-    "gh_open_issues": 4,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "a2a",
-      "agent-discovery",
-      "agent-protocol",
-      "agent-registry",
-      "ai-agents",
-      "dns",
-      "mcp",
-      "mtls",
-      "python",
-      "typescript"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "agentbodegastore/agentbodega",
@@ -1622,13 +1349,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 3,
-    "last_commit": "2026-07-09T02:56:02Z",
-    "gh_forks": 1,
-    "gh_open_issues": 4,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": []
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "elisymlabs/elisym",
@@ -157167,6 +156889,47 @@
       "macos": false,
       "windows": false,
       "linux": false,
+      "remote": false,
+      "plugin": false,
+      "tool": false,
+      "package": false
+    },
+    "compatible_clients": [
+      "claude_code",
+      "cursor",
+      "codex",
+      "windsurf",
+      "continue",
+      "cline"
+    ],
+    "source": "punkpeye/awesome-mcp-servers",
+    "stars": 0,
+    "last_commit": ""
+  },
+  {
+    "name": "shadow1x88/doc2schema",
+    "url": "https://github.com/shadow1x88/doc2schema",
+    "github_url": "https://github.com/shadow1x88/doc2schema",
+    "description": "Extract schema-valid JSON from messy documents with per-field confidence and source citations; absent fields return null instead of being invented.",
+    "category": "Search & Data Extraction",
+    "subcategory": "",
+    "language": "",
+    "badges": {
+      "official": false,
+      "fast": false,
+      "cloud": false,
+      "local_install": true,
+      "python": true,
+      "nodejs": false,
+      "rust": false,
+      "go": false,
+      "java": false,
+      "ai_native": false,
+      "cli": false,
+      "embedded": false,
+      "macos": true,
+      "windows": true,
+      "linux": true,
       "remote": false,
       "plugin": false,
       "tool": false,
