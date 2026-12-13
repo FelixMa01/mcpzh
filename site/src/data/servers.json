@@ -998,7 +998,7 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 543,
+    "stars": 544,
     "last_commit": "2026-12-08T16:14:16Z",
     "gh_forks": 76,
     "gh_open_issues": 19,
@@ -1392,9 +1392,9 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 0,
-    "last_commit": "2026-12-12T12:18:17Z",
+    "last_commit": "2026-12-13T06:16:58Z",
     "gh_forks": 0,
-    "gh_open_issues": 12,
+    "gh_open_issues": 16,
     "gh_license": "MIT",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -1457,7 +1457,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 0,
-    "last_commit": "2026-12-11T17:50:17Z",
+    "last_commit": "2026-12-12T16:41:10Z",
     "gh_forks": 0,
     "gh_open_issues": 0,
     "gh_license": "CC-BY-4.0",
@@ -2551,9 +2551,9 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 48,
-    "last_commit": "2026-12-12T08:50:53Z",
+    "last_commit": "2026-12-13T00:37:32Z",
     "gh_forks": 11,
-    "gh_open_issues": 8,
+    "gh_open_issues": 9,
     "gh_license": "MIT",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -2676,9 +2676,9 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 1,
-    "last_commit": "2026-12-12T11:15:51Z",
+    "last_commit": "2026-12-12T15:04:27Z",
     "gh_forks": 3,
-    "gh_open_issues": 15,
+    "gh_open_issues": 14,
     "gh_license": "",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -2956,7 +2956,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 393,
-    "last_commit": "2026-12-12T03:48:22Z",
+    "last_commit": "2026-12-12T21:36:42Z",
     "gh_forks": 41,
     "gh_open_issues": 2,
     "gh_license": "MIT",
@@ -3076,7 +3076,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 0,
-    "last_commit": "2026-12-08T13:55:06Z",
+    "last_commit": "2026-12-13T01:34:48Z",
     "gh_forks": 0,
     "gh_open_issues": 1,
     "gh_license": "MIT",
@@ -3191,7 +3191,7 @@
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 5,
     "last_commit": "2026-11-25T22:31:09Z",
-    "gh_forks": 4,
+    "gh_forks": 5,
     "gh_open_issues": 6,
     "gh_license": "MIT",
     "gh_default_branch": "main",
@@ -3367,8 +3367,24 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 22,
+    "last_commit": "2025-08-29T06:28:47Z",
+    "gh_forks": 5,
+    "gh_open_issues": 4,
+    "gh_license": "NOASSERTION",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "ai",
+      "claude",
+      "crew-ai",
+      "cursor",
+      "langchain",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "openai",
+      "vscode"
+    ]
   },
   {
     "name": "depwire/depwire",
@@ -11363,17 +11379,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 0,
-    "last_commit": "2026-12-09T21:44:27Z",
-    "gh_forks": 0,
-    "gh_open_issues": 0,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "mcp",
-      "music-analysis",
-      "x402",
-      "x402-payment"
-    ]
+    "last_commit": ""
   },
   {
     "name": "leonardoca1/aesthetics-wiki-mcp",
@@ -14119,8 +14125,21 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 9,
+    "last_commit": "2026-08-29T15:05:28Z",
+    "gh_forks": 1,
+    "gh_open_issues": 1,
+    "gh_license": "MIT",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "brand-kit",
+      "claude",
+      "design-system",
+      "mcp",
+      "model-context-protocol",
+      "open-source",
+      "typescript"
+    ]
   },
   {
     "name": "erajasekar/ai-diagram-maker-mcp",
@@ -142467,6 +142486,47 @@
       "local_install": true,
       "python": false,
       "nodejs": true,
+      "rust": false,
+      "go": false,
+      "java": false,
+      "ai_native": false,
+      "cli": false,
+      "embedded": false,
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "remote": false,
+      "plugin": false,
+      "tool": false,
+      "package": false
+    },
+    "compatible_clients": [
+      "claude_code",
+      "cursor",
+      "codex",
+      "windsurf",
+      "continue",
+      "cline"
+    ],
+    "source": "punkpeye/awesome-mcp-servers",
+    "stars": 0,
+    "last_commit": ""
+  },
+  {
+    "name": "simplebytes-com/hypertxt-python",
+    "url": "https://github.com/simplebytes-com/hypertxt-python",
+    "github_url": "https://github.com/simplebytes-com/hypertxt-python",
+    "description": "Search Console research, article generation, review and publishing for AI agents.",
+    "category": "Marketing",
+    "subcategory": "",
+    "language": "",
+    "badges": {
+      "official": true,
+      "fast": false,
+      "cloud": true,
+      "local_install": false,
+      "python": true,
+      "nodejs": false,
       "rust": false,
       "go": false,
       "java": false,
