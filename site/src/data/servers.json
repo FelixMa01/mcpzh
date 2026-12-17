@@ -461,7 +461,7 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 3,
+    "stars": 4,
     "last_commit": "2026-12-08T15:31:01Z",
     "gh_forks": 1,
     "gh_open_issues": 9,
@@ -2362,7 +2362,7 @@
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 254,
     "last_commit": "2026-12-17T07:35:18Z",
-    "gh_forks": 52,
+    "gh_forks": 53,
     "gh_open_issues": 62,
     "gh_license": "Apache-2.0",
     "gh_default_branch": "main",
@@ -2528,7 +2528,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 48,
-    "last_commit": "2026-12-17T05:35:09Z",
+    "last_commit": "2026-12-17T18:06:05Z",
     "gh_forks": 11,
     "gh_open_issues": 11,
     "gh_license": "MIT",
@@ -2935,7 +2935,7 @@
     "stars": 392,
     "last_commit": "2026-12-16T16:32:44Z",
     "gh_forks": 42,
-    "gh_open_issues": 1,
+    "gh_open_issues": 2,
     "gh_license": "MIT",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -3345,8 +3345,24 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 22,
+    "last_commit": "2025-08-29T06:28:47Z",
+    "gh_forks": 5,
+    "gh_open_issues": 3,
+    "gh_license": "NOASSERTION",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "ai",
+      "claude",
+      "crew-ai",
+      "cursor",
+      "langchain",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "openai",
+      "vscode"
+    ]
   },
   {
     "name": "depwire/depwire",
@@ -9003,8 +9019,34 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 5,
+    "last_commit": "2026-12-17T15:17:05Z",
+    "gh_forks": 1,
+    "gh_open_issues": 1,
+    "gh_license": "MIT",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "3d",
+      "3d-rendering",
+      "agent-skills",
+      "ai-agents",
+      "blender",
+      "blender-mcp",
+      "bpy",
+      "chatgpt",
+      "chatgpt-apps",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "cloud-gpu",
+      "codex",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "render-farm"
+    ]
   },
   {
     "name": "albertnahas/icogenie-mcp",
