@@ -999,7 +999,7 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 551,
+    "stars": 552,
     "last_commit": "2026-12-21T20:56:43Z",
     "gh_forks": 78,
     "gh_open_issues": 23,
@@ -1489,9 +1489,9 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 22,
-    "last_commit": "2026-12-01T01:38:43Z",
+    "last_commit": "2026-12-22T01:33:43Z",
     "gh_forks": 0,
-    "gh_open_issues": 2,
+    "gh_open_issues": 3,
     "gh_license": "MIT",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -2361,7 +2361,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 255,
-    "last_commit": "2026-12-21T15:16:00Z",
+    "last_commit": "2026-12-22T04:39:29Z",
     "gh_forks": 53,
     "gh_open_issues": 63,
     "gh_license": "Apache-2.0",
@@ -2528,7 +2528,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 48,
-    "last_commit": "2026-12-21T20:51:40Z",
+    "last_commit": "2026-12-22T03:14:28Z",
     "gh_forks": 11,
     "gh_open_issues": 11,
     "gh_license": "MIT",
@@ -3345,24 +3345,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 22,
-    "last_commit": "2025-08-29T06:28:47Z",
-    "gh_forks": 5,
-    "gh_open_issues": 3,
-    "gh_license": "NOASSERTION",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "ai",
-      "claude",
-      "crew-ai",
-      "cursor",
-      "langchain",
-      "llm",
-      "mcp",
-      "mcp-server",
-      "openai",
-      "vscode"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "depwire/depwire",
