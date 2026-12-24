@@ -1434,7 +1434,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 0,
-    "last_commit": "2026-12-23T08:30:53Z",
+    "last_commit": "2026-12-24T08:29:52Z",
     "gh_forks": 0,
     "gh_open_issues": 0,
     "gh_license": "CC-BY-4.0",
@@ -2111,7 +2111,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 6,
-    "last_commit": "2026-12-23T15:42:19Z",
+    "last_commit": "2026-12-24T05:39:36Z",
     "gh_forks": 0,
     "gh_open_issues": 1,
     "gh_license": "MIT",
@@ -2369,9 +2369,9 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 256,
-    "last_commit": "2026-12-24T03:50:40Z",
+    "last_commit": "2026-12-24T09:20:54Z",
     "gh_forks": 53,
-    "gh_open_issues": 69,
+    "gh_open_issues": 66,
     "gh_license": "Apache-2.0",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -2940,7 +2940,7 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 393,
+    "stars": 392,
     "last_commit": "2026-12-21T15:36:33Z",
     "gh_forks": 42,
     "gh_open_issues": 4,
@@ -3184,8 +3184,24 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 5,
+    "last_commit": "2026-11-25T22:31:09Z",
+    "gh_forks": 5,
+    "gh_open_issues": 6,
+    "gh_license": "MIT",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "ai-agents",
+      "ai-tools",
+      "api-gateway",
+      "cloudflare-workers",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openapi",
+      "serverless"
+    ]
   },
   {
     "name": "cinderwright-ai/cinderwright-api",
@@ -3225,8 +3241,26 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 4,
+    "last_commit": "2026-08-30T13:00:19Z",
+    "gh_forks": 1,
+    "gh_open_issues": 4,
+    "gh_license": "MIT",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "agent",
+      "ai-agent",
+      "api",
+      "autonomous-agent",
+      "base",
+      "discovery",
+      "mcp",
+      "mcp-server",
+      "micropayments",
+      "openclaw",
+      "usdc",
+      "x402"
+    ]
   },
   {
     "name": "Continuum-AI-Corp/orcarouter-mcp-server",
@@ -3266,8 +3300,29 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 14,
+    "last_commit": "2026-10-22T07:05:30Z",
+    "gh_forks": 6,
+    "gh_open_issues": 7,
+    "gh_license": "MIT",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "ai-gateway",
+      "anthropic",
+      "claude-code",
+      "claude-desktop",
+      "cursor",
+      "deepseek",
+      "gemini",
+      "grok",
+      "llm",
+      "mcp",
+      "minimax",
+      "model-context-protocol",
+      "openai",
+      "orcarouter",
+      "windsur"
+    ]
   },
   {
     "name": "Data-Everything/mcp-server-templates",
@@ -15361,8 +15416,22 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 2,
+    "last_commit": "2026-11-22T19:16:28Z",
+    "gh_forks": 0,
+    "gh_open_issues": 0,
+    "gh_license": "MIT",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "ai",
+      "bioinformatics",
+      "genomics",
+      "mcp",
+      "model-context-protocol",
+      "nextflow",
+      "provenance",
+      "reproducibility"
+    ]
   },
   {
     "name": "ammawla/encode-toolkit",
