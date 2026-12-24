@@ -1000,9 +1000,9 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 554,
-    "last_commit": "2026-12-23T17:29:07Z",
+    "last_commit": "2026-12-24T16:25:09Z",
     "gh_forks": 79,
-    "gh_open_issues": 17,
+    "gh_open_issues": 20,
     "gh_license": "Apache-2.0",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -2370,7 +2370,7 @@
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 256,
     "last_commit": "2026-12-24T09:20:54Z",
-    "gh_forks": 53,
+    "gh_forks": 54,
     "gh_open_issues": 66,
     "gh_license": "Apache-2.0",
     "gh_default_branch": "main",
@@ -2603,9 +2603,9 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 28,
-    "last_commit": "2026-12-23T05:53:39Z",
+    "last_commit": "2026-12-24T22:11:07Z",
     "gh_forks": 10,
-    "gh_open_issues": 10,
+    "gh_open_issues": 4,
     "gh_license": "MIT",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -3064,7 +3064,7 @@
     "stars": 0,
     "last_commit": "2026-12-23T15:27:30Z",
     "gh_forks": 1,
-    "gh_open_issues": 2,
+    "gh_open_issues": 3,
     "gh_license": "MIT",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -3362,8 +3362,24 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 22,
+    "last_commit": "2025-08-29T06:28:47Z",
+    "gh_forks": 5,
+    "gh_open_issues": 3,
+    "gh_license": "NOASSERTION",
+    "gh_default_branch": "main",
+    "gh_topics": [
+      "ai",
+      "claude",
+      "crew-ai",
+      "cursor",
+      "langchain",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "openai",
+      "vscode"
+    ]
   },
   {
     "name": "depwire/depwire",
@@ -15416,22 +15432,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 2,
-    "last_commit": "2026-11-22T19:16:28Z",
-    "gh_forks": 0,
-    "gh_open_issues": 0,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "ai",
-      "bioinformatics",
-      "genomics",
-      "mcp",
-      "model-context-protocol",
-      "nextflow",
-      "provenance",
-      "reproducibility"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "ammawla/encode-toolkit",
