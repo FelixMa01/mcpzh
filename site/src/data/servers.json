@@ -1000,9 +1000,9 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 556,
-    "last_commit": "2026-12-30T00:54:28Z",
+    "last_commit": "2026-12-30T13:01:30Z",
     "gh_forks": 85,
-    "gh_open_issues": 24,
+    "gh_open_issues": 25,
     "gh_license": "Apache-2.0",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -1807,7 +1807,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 19,
-    "last_commit": "2026-12-29T19:16:09Z",
+    "last_commit": "2026-12-30T09:15:57Z",
     "gh_forks": 0,
     "gh_open_issues": 0,
     "gh_license": "MIT",
@@ -2111,9 +2111,9 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 6,
-    "last_commit": "2026-12-29T19:38:12Z",
+    "last_commit": "2026-12-30T09:42:50Z",
     "gh_forks": 0,
-    "gh_open_issues": 1,
+    "gh_open_issues": 2,
     "gh_license": "MIT",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -2369,10 +2369,10 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 258,
-    "last_commit": "2026-12-30T04:03:08Z",
-    "gh_forks": 56,
-    "gh_open_issues": 73,
+    "stars": 259,
+    "last_commit": "2026-12-30T13:04:44Z",
+    "gh_forks": 59,
+    "gh_open_issues": 66,
     "gh_license": "Apache-2.0",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -2537,9 +2537,9 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 48,
-    "last_commit": "2026-12-30T00:40:14Z",
+    "last_commit": "2026-12-30T11:37:49Z",
     "gh_forks": 11,
-    "gh_open_issues": 10,
+    "gh_open_issues": 16,
     "gh_license": "MIT",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -3363,24 +3363,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 22,
-    "last_commit": "2025-08-29T06:28:47Z",
-    "gh_forks": 5,
-    "gh_open_issues": 3,
-    "gh_license": "NOASSERTION",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "ai",
-      "claude",
-      "crew-ai",
-      "cursor",
-      "langchain",
-      "llm",
-      "mcp",
-      "mcp-server",
-      "openai",
-      "vscode"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "depwire/depwire",
