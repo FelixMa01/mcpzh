@@ -999,7 +999,7 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 558,
+    "stars": 559,
     "last_commit": "2026-12-30T13:58:42Z",
     "gh_forks": 85,
     "gh_open_issues": 25,
@@ -1646,9 +1646,9 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 21,
-    "last_commit": "2026-12-22T07:57:49Z",
+    "last_commit": "2027-01-01T14:52:41Z",
     "gh_forks": 4,
-    "gh_open_issues": 5,
+    "gh_open_issues": 8,
     "gh_license": "MIT",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -2370,9 +2370,9 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 259,
-    "last_commit": "2027-01-01T14:08:04Z",
+    "last_commit": "2027-01-01T14:24:03Z",
     "gh_forks": 60,
-    "gh_open_issues": 69,
+    "gh_open_issues": 68,
     "gh_license": "Apache-2.0",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -2662,7 +2662,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 1,
-    "last_commit": "2027-01-01T12:29:24Z",
+    "last_commit": "2027-01-01T22:44:17Z",
     "gh_forks": 3,
     "gh_open_issues": 13,
     "gh_license": "",
@@ -14859,8 +14859,13 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 0,
-    "last_commit": ""
+    "stars": 30,
+    "last_commit": "2027-01-01T13:28:08Z",
+    "gh_forks": 1,
+    "gh_open_issues": 6,
+    "gh_license": "MIT",
+    "gh_default_branch": "main",
+    "gh_topics": []
   },
   {
     "name": "rdanieli/tentra-mcp",
