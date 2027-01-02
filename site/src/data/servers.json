@@ -1807,7 +1807,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 20,
-    "last_commit": "2027-01-01T00:51:51Z",
+    "last_commit": "2027-01-02T00:55:09Z",
     "gh_forks": 1,
     "gh_open_issues": 0,
     "gh_license": "MIT",
@@ -2537,9 +2537,9 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 48,
-    "last_commit": "2026-12-30T20:44:53Z",
+    "last_commit": "2027-01-02T03:59:45Z",
     "gh_forks": 11,
-    "gh_open_issues": 17,
+    "gh_open_issues": 18,
     "gh_license": "MIT",
     "gh_default_branch": "main",
     "gh_topics": [
@@ -2662,7 +2662,7 @@
     ],
     "source": "punkpeye/awesome-mcp-servers",
     "stars": 1,
-    "last_commit": "2027-01-01T22:44:17Z",
+    "last_commit": "2027-01-02T00:48:27Z",
     "gh_forks": 3,
     "gh_open_issues": 13,
     "gh_license": "",
@@ -3301,29 +3301,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 14,
-    "last_commit": "2026-10-22T07:05:30Z",
-    "gh_forks": 7,
-    "gh_open_issues": 7,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "ai-gateway",
-      "anthropic",
-      "claude-code",
-      "claude-desktop",
-      "cursor",
-      "deepseek",
-      "gemini",
-      "grok",
-      "llm",
-      "mcp",
-      "minimax",
-      "model-context-protocol",
-      "openai",
-      "orcarouter",
-      "windsur"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "Data-Everything/mcp-server-templates",
@@ -3363,24 +3342,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 22,
-    "last_commit": "2025-08-29T06:28:47Z",
-    "gh_forks": 5,
-    "gh_open_issues": 3,
-    "gh_license": "NOASSERTION",
-    "gh_default_branch": "main",
-    "gh_topics": [
-      "ai",
-      "claude",
-      "crew-ai",
-      "cursor",
-      "langchain",
-      "llm",
-      "mcp",
-      "mcp-server",
-      "openai",
-      "vscode"
-    ]
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "depwire/depwire",
@@ -14859,13 +14822,8 @@
       "cline"
     ],
     "source": "punkpeye/awesome-mcp-servers",
-    "stars": 30,
-    "last_commit": "2027-01-01T13:28:08Z",
-    "gh_forks": 1,
-    "gh_open_issues": 6,
-    "gh_license": "MIT",
-    "gh_default_branch": "main",
-    "gh_topics": []
+    "stars": 0,
+    "last_commit": ""
   },
   {
     "name": "rdanieli/tentra-mcp",
